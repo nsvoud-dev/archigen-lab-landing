@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Archigen Lab | AI Architecture Platform</title>
+  <meta name="description" content="Archigen Lab builds enterprise-grade generative infrastructure for high-fidelity architectural visualization and 4K rendering.">
+  <link rel="icon" type="image/png" href="./Logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ["Inter", "system-ui", "sans-serif"]
+          },
+          colors: {
+            brand: {
+              400: "#60A5FA",
+              500: "#3B82F6",
+              600: "#2563EB"
+            }
+          },
+          boxShadow: {
+            glow: "0 0 0 1px rgba(96,165,250,.2), 0 20px 45px -20px rgba(59,130,246,.45)"
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    .grid-bg {
+      background-image:
+        linear-gradient(to right, rgba(148, 163, 184, 0.08) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(148, 163, 184, 0.08) 1px, transparent 1px);
+      background-size: 32px 32px;
+    }
+    @keyframes fade-up {
+      from { opacity: 0; transform: translateY(18px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fade-up {
+      animation: fade-up .8s ease-out both;
+    }
+    .delay-100 { animation-delay: .1s; }
+    .delay-200 { animation-delay: .2s; }
+    .delay-300 { animation-delay: .3s; }
+    .delay-400 { animation-delay: .4s; }
+  </style>
+</head>
+<body class="bg-slate-950 text-slate-100 antialiased selection:bg-brand-500/40">
+  <div class="absolute inset-0 -z-10 grid-bg"></div>
+  <div class="pointer-events-none absolute -top-24 left-1/2 -z-10 h-64 w-64 -translate-x-1/2 rounded-full bg-brand-500/30 blur-3xl"></div>
+
+  <header class="sticky top-0 z-50 border-b border-white/10 bg-slate-950/70 backdrop-blur-xl">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 lg:px-8">
+      <a href="#" class="flex items-center gap-2 text-lg font-semibold tracking-tight">
+        <span class="inline-flex h-9 w-9 items-center justify-center overflow-hidden rounded-lg border border-white/15 bg-white/5 shadow-glow">
+          <img src="./Logo.png" alt="Archigen Lab logo" class="h-full w-full object-cover">
+        </span>
+        Archigen Lab
+      </a>
+      <ul class="hidden items-center gap-8 text-sm text-slate-300 md:flex">
+        <li><a href="#features" class="transition hover:text-white">Features</a></li>
+        <li><a href="#api" class="transition hover:text-white">API</a></li>
+        <li><a href="#docs" class="transition hover:text-white">Documentation</a></li>
+      </ul>
+      <a href="#footer" class="js-open-waitlist rounded-lg border border-brand-400/40 bg-brand-500/20 px-4 py-2 text-sm font-medium text-brand-300 transition hover:bg-brand-500/30 hover:text-white">
+        Get Started
+      </a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="mx-auto max-w-7xl px-6 pb-20 pt-20 lg:px-8 lg:pt-28">
+      <div class="mx-auto max-w-4xl text-center">
+        <p class="animate-fade-up inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-4 py-2 text-xs uppercase tracking-[0.14em] text-slate-300">
+          <i data-lucide="sparkles" class="h-3.5 w-3.5 text-brand-400"></i>
+          Generative Architecture Platform
+        </p>
+        <h1 class="animate-fade-up delay-100 mt-6 text-balance text-4xl font-extrabold leading-tight sm:text-5xl lg:text-6xl">
+          Architectural Vision, Accelerated by AI
+        </h1>
+        <p class="animate-fade-up delay-200 mx-auto mt-6 max-w-3xl text-lg text-slate-300 sm:text-xl">
+          Enterprise-grade generative infrastructure for high-fidelity architectural visualization and 4K rendering.
+        </p>
+        <div class="animate-fade-up delay-300 mt-10 flex flex-wrap items-center justify-center gap-4">
+          <a href="#footer" class="js-open-waitlist rounded-lg bg-brand-500 px-6 py-3 text-sm font-semibold text-white transition hover:bg-brand-600">
+            Start Building
+          </a>
+          <a href="#" class="js-open-waitlist rounded-lg border border-white/20 bg-white/5 px-6 py-3 text-sm font-semibold text-slate-200 transition hover:bg-white/10">
+            View API Docs
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="mx-auto max-w-7xl px-6 pb-20 lg:px-8">
+      <div class="rounded-2xl border border-white/10 bg-white/[0.03] p-5 backdrop-blur-xl sm:p-8">
+        <div class="mb-8 flex items-center justify-between gap-4">
+          <h2 class="text-xl font-semibold sm:text-2xl">Design Showcase</h2>
+          <span class="text-xs uppercase tracking-[0.14em] text-slate-400">4K Render Concepts</span>
+        </div>
+        <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <article class="animate-fade-up overflow-hidden rounded-xl border border-white/10 bg-slate-900/40">
+            <img src="https://images.unsplash.com/photo-1464146072230-91cabc968266?auto=format&fit=crop&w=900&q=80" alt="Futuristic glass tower concept" class="h-56 w-full object-cover">
+          </article>
+          <article class="animate-fade-up delay-100 overflow-hidden rounded-xl border border-white/10 bg-slate-900/40">
+            <img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=900&q=80" alt="Parametric facade architecture concept" class="h-56 w-full object-cover">
+          </article>
+          <article class="animate-fade-up delay-200 overflow-hidden rounded-xl border border-white/10 bg-slate-900/40">
+            <img src="https://images.unsplash.com/photo-1479839672679-a46483c0e7c8?auto=format&fit=crop&w=900&q=80" alt="High-rise urban development rendering" class="h-56 w-full object-cover">
+          </article>
+          <article class="animate-fade-up delay-300 overflow-hidden rounded-xl border border-white/10 bg-slate-900/40">
+            <img src="https://images.unsplash.com/photo-1488972685288-c3fd157d7c7a?auto=format&fit=crop&w=900&q=80" alt="Minimal modern architecture interior-exterior concept" class="h-56 w-full object-cover">
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="api" class="mx-auto max-w-7xl px-6 pb-20 lg:px-8">
+      <div class="rounded-2xl border border-white/10 bg-gradient-to-br from-white/[0.05] to-white/[0.02] p-6 backdrop-blur-xl sm:p-10">
+        <h2 class="text-xl font-semibold sm:text-2xl">Core Technology Stack</h2>
+        <p class="mt-3 max-w-3xl text-slate-300">
+          Built for production-grade AI workloads, optimized rendering throughput, and seamless integration with enterprise toolchains.
+        </p>
+        <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <article class="animate-fade-up rounded-xl border border-white/10 bg-slate-900/45 p-5">
+            <i data-lucide="brain-circuit" class="mb-3 h-6 w-6 text-brand-400"></i>
+            <h3 class="font-semibold">Vertex AI</h3>
+            <p class="mt-2 text-sm text-slate-300">Advanced model orchestration for architectural generation pipelines and prompt control.</p>
+          </article>
+          <article class="animate-fade-up delay-100 rounded-xl border border-white/10 bg-slate-900/45 p-5">
+            <i data-lucide="cpu" class="mb-3 h-6 w-6 text-brand-400"></i>
+            <h3 class="font-semibold">GPU Acceleration</h3>
+            <p class="mt-2 text-sm text-slate-300">Low-latency parallel compute for high-fidelity previews and production-ready 4K rendering.</p>
+          </article>
+          <article class="animate-fade-up delay-200 rounded-xl border border-white/10 bg-slate-900/45 p-5">
+            <i data-lucide="plug-zap" class="mb-3 h-6 w-6 text-brand-400"></i>
+            <h3 class="font-semibold">REST API</h3>
+            <p class="mt-2 text-sm text-slate-300">Secure API-first architecture with scalable endpoints for integrations and enterprise automation.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="docs" class="mx-auto max-w-7xl px-6 pb-24 lg:px-8">
+      <div class="animate-fade-up rounded-2xl border border-brand-400/30 bg-brand-500/10 p-8 text-center shadow-glow">
+        <h2 class="text-2xl font-bold sm:text-3xl">Ship Future-Ready Architecture Products</h2>
+        <p class="mx-auto mt-3 max-w-2xl text-slate-200/90">
+          From concept ideation to photoreal rendering, Archigen Lab helps teams design faster, iterate smarter, and deploy creative workflows at enterprise scale.
+        </p>
+        <a href="#" class="js-open-waitlist mt-7 inline-flex items-center gap-2 rounded-lg bg-white px-6 py-3 text-sm font-semibold text-slate-900 transition hover:bg-slate-200">
+          Open Documentation
+          <i data-lucide="arrow-up-right" class="h-4 w-4"></i>
+        </a>
+      </div>
+    </section>
+
+    <section class="mx-auto max-w-7xl px-6 pb-24 lg:px-8">
+      <div class="mb-8">
+        <h2 class="text-xl font-semibold sm:text-2xl">Pricing</h2>
+        <p class="mt-3 max-w-3xl text-slate-300">
+          Flexible plans for teams shipping next-generation architectural experiences.
+        </p>
+      </div>
+      <div class="grid gap-4 lg:grid-cols-3">
+        <article class="animate-fade-up rounded-2xl border border-white/10 bg-white/[0.03] p-6 backdrop-blur-xl">
+          <p class="text-sm font-medium text-brand-300">Starter</p>
+          <p class="mt-3 text-3xl font-bold">Free</p>
+          <p class="mt-2 text-sm text-slate-300">For testing and early exploration workflows.</p>
+          <a href="#" class="js-open-waitlist mt-6 inline-flex w-full items-center justify-center rounded-lg border border-white/20 bg-white/5 px-4 py-2.5 text-sm font-semibold text-slate-100 transition hover:bg-white/10">
+            Notify Me
+          </a>
+        </article>
+        <article class="animate-fade-up delay-100 rounded-2xl border border-brand-400/40 bg-brand-500/10 p-6 backdrop-blur-xl shadow-glow">
+          <p class="text-sm font-medium text-brand-300">Professional</p>
+          <p class="mt-3 text-3xl font-bold">$49<span class="text-lg font-medium text-slate-300">/mo</span></p>
+          <p class="mt-2 text-sm text-slate-300">For small architecture studios and production teams.</p>
+          <a href="#" class="js-open-waitlist mt-6 inline-flex w-full items-center justify-center rounded-lg bg-brand-500 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-brand-600">
+            Notify Me
+          </a>
+        </article>
+        <article class="animate-fade-up delay-200 rounded-2xl border border-white/10 bg-white/[0.03] p-6 backdrop-blur-xl">
+          <p class="text-sm font-medium text-brand-300">Enterprise</p>
+          <p class="mt-3 text-3xl font-bold">Custom</p>
+          <p class="mt-2 text-sm text-slate-300">For large organizations with dedicated API access and governance.</p>
+          <a href="#" class="js-open-waitlist mt-6 inline-flex w-full items-center justify-center rounded-lg border border-white/20 bg-white/5 px-4 py-2.5 text-sm font-semibold text-slate-100 transition hover:bg-white/10">
+            Notify Me
+          </a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <div id="waitlist-modal" class="pointer-events-none fixed inset-0 z-[60] flex items-center justify-center bg-slate-950/70 px-4 opacity-0 backdrop-blur-sm transition duration-300" aria-hidden="true">
+    <div class="w-full max-w-md rounded-2xl border border-white/15 bg-slate-900/80 p-6 shadow-glow backdrop-blur-xl">
+      <div class="mb-5 flex items-start justify-between gap-4">
+        <div>
+          <h3 class="text-xl font-semibold">Join the Archigen Waitlist</h3>
+          <p class="mt-2 text-sm text-slate-300">Get notified when platform access opens for your team.</p>
+        </div>
+        <button type="button" id="waitlist-close" class="rounded-md border border-white/20 bg-white/5 p-2 text-slate-300 transition hover:bg-white/10 hover:text-white" aria-label="Close waitlist modal">
+          <i data-lucide="x" class="h-4 w-4"></i>
+        </button>
+      </div>
+      <form id="waitlist-form" class="space-y-4">
+        <label for="waitlist-email" class="block text-sm font-medium text-slate-200">Work Email</label>
+        <input id="waitlist-email" type="email" required placeholder="you@company.com" class="w-full rounded-lg border border-white/15 bg-slate-950/70 px-4 py-3 text-slate-100 placeholder:text-slate-500 outline-none transition focus:border-brand-400 focus:ring-2 focus:ring-brand-500/30">
+        <button type="submit" class="w-full rounded-lg bg-brand-500 px-4 py-3 text-sm font-semibold text-white transition hover:bg-brand-600">
+          Notify Me
+        </button>
+        <p id="waitlist-success" class="hidden rounded-lg border border-emerald-400/30 bg-emerald-500/10 px-4 py-3 text-sm text-emerald-200">
+          Your email has been saved. We will keep you informed.
+        </p>
+      </form>
+    </div>
+  </div>
+
+  <footer id="footer" class="border-t border-white/10 bg-slate-950/85">
+    <div class="mx-auto flex max-w-7xl flex-col gap-3 px-6 py-8 text-sm text-slate-400 sm:flex-row sm:items-center sm:justify-between lg:px-8">
+      <p>© 2026 Archigen Lab. All rights reserved.</p>
+      <a href="mailto:contact@archigenlab.com" class="transition hover:text-white">contact@archigenlab.com</a>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>
+    lucide.createIcons();
+
+    const waitlistModal = document.getElementById("waitlist-modal");
+    const waitlistClose = document.getElementById("waitlist-close");
+    const waitlistForm = document.getElementById("waitlist-form");
+    const waitlistEmail = document.getElementById("waitlist-email");
+    const waitlistSuccess = document.getElementById("waitlist-success");
+    const waitlistTriggers = document.querySelectorAll(".js-open-waitlist");
+
+    const openWaitlistModal = () => {
+      waitlistForm.reset();
+      waitlistSuccess.classList.add("hidden");
+      waitlistModal.classList.remove("opacity-0", "pointer-events-none");
+      waitlistModal.setAttribute("aria-hidden", "false");
+      setTimeout(() => waitlistEmail.focus(), 80);
+    };
+
+    const closeWaitlistModal = () => {
+      waitlistModal.classList.add("opacity-0", "pointer-events-none");
+      waitlistModal.setAttribute("aria-hidden", "true");
+    };
+
+    waitlistTriggers.forEach((trigger) => {
+      trigger.addEventListener("click", (event) => {
+        event.preventDefault();
+        openWaitlistModal();
+      });
+    });
+
+    waitlistClose.addEventListener("click", closeWaitlistModal);
+
+    waitlistForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+      waitlistSuccess.classList.remove("hidden");
+      waitlistEmail.blur();
+    });
+
+    waitlistModal.addEventListener("click", (event) => {
+      if (event.target === waitlistModal) closeWaitlistModal();
+    });
+
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && waitlistModal.getAttribute("aria-hidden") === "false") {
+        closeWaitlistModal();
+      }
+    });
+  </script>
+</body>
+</html>
